@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="270" viewBox="0 0 760 270" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" role="img" aria-label="Before: item, BOS, query, suffix. After: BOS, item, query, suffix.">
+<rect x="0.5" y="0.5" width="759" height="269" rx="12" fill="#ffffff" stroke="#d0d7de"/>
+<text x="24" y="36" font-size="16" fill="#cf222e" font-weight="700" text-anchor="start">Before</text>
+<text x="92" y="36" font-size="13" fill="#59636e" font-weight="400" text-anchor="start">BOS lands between the item and the query</text>
+<rect x="24" y="50" width="170" height="46" rx="8" fill="#ddf4ff" stroke="#0969da" stroke-width="1.5"/>
+<text x="109.0" y="78" font-size="14" fill="#1f2328" font-weight="600" text-anchor="middle">item</text>
+<rect x="202" y="50" width="76" height="46" rx="8" fill="#fff1c2" stroke="#bf8700" stroke-width="1.5"/>
+<text x="240.0" y="78" font-size="14" fill="#1f2328" font-weight="600" text-anchor="middle">BOS</text>
+<rect x="286" y="50" width="300" height="46" rx="8" fill="#fbefff" stroke="#8250df" stroke-width="1.5"/>
+<text x="436.0" y="78" font-size="14" fill="#1f2328" font-weight="600" text-anchor="middle">query</text>
+<rect x="594" y="50" width="142" height="46" rx="8" fill="#f6f8fa" stroke="#8c959f" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="665.0" y="78" font-size="14" fill="#1f2328" font-weight="600" text-anchor="middle">suffix, if any</text>
+<text x="24" y="142" font-size="16" fill="#1a7f37" font-weight="700" text-anchor="start">After</text>
+<text x="80" y="142" font-size="13" fill="#59636e" font-weight="400" text-anchor="start">BOS starts the prompt</text>
+<rect x="24" y="156" width="76" height="46" rx="8" fill="#fff1c2" stroke="#bf8700" stroke-width="1.5"/>
+<text x="62.0" y="184" font-size="14" fill="#1f2328" font-weight="600" text-anchor="middle">BOS</text>
+<rect x="108" y="156" width="170" height="46" rx="8" fill="#ddf4ff" stroke="#0969da" stroke-width="1.5"/>
+<text x="193.0" y="184" font-size="14" fill="#1f2328" font-weight="600" text-anchor="middle">item</text>
+<rect x="286" y="156" width="300" height="46" rx="8" fill="#fbefff" stroke="#8250df" stroke-width="1.5"/>
+<text x="436.0" y="184" font-size="14" fill="#1f2328" font-weight="600" text-anchor="middle">query</text>
+<rect x="594" y="156" width="142" height="46" rx="8" fill="#f6f8fa" stroke="#8c959f" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="665.0" y="184" font-size="14" fill="#1f2328" font-weight="600" text-anchor="middle">suffix, if any</text>
+<text x="24" y="232" font-size="13" fill="#59636e" font-weight="400" text-anchor="start">facebook/opt-125m, HTTP test example, score for “Yes”</text>
+<text x="24" y="254" font-size="14" fill="#1f2328" font-weight="600" text-anchor="start">Before: 0.7023     After: 0.5702     Explicit token-ID reference: 0.5702</text>
+</svg>
